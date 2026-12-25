@@ -1,0 +1,37 @@
+feature,group,type,timing,set_a,set_b,exclusion_reason
+Marital Status,demographic,nominal,enrollment,True,True,
+Application mode,admission,nominal,enrollment,True,True,
+Application order,admission,ordinal,enrollment,True,True,
+Course,admission,nominal,enrollment,True,True,
+Daytime/evening attendance,admission,binary,enrollment,True,True,
+Previous qualification,admission,nominal,enrollment,True,True,
+Previous qualification (grade),admission,numerical,enrollment,True,True,
+Nacionality,demographic,nominal,enrollment,True,True,
+Mother's qualification,socioeconomic,nominal,enrollment,True,True,
+Father's qualification,socioeconomic,nominal,enrollment,True,True,
+Mother's occupation,socioeconomic,nominal,enrollment,True,True,
+Father's occupation,socioeconomic,nominal,enrollment,True,True,
+Admission grade,admission,numerical,enrollment,True,True,
+Displaced,demographic,binary,enrollment,True,True,
+Educational special needs,socioeconomic,binary,enrollment,True,True,
+Debtor,socioeconomic,binary,unclear,False,False,Recording time is not documented (temporal leakage risk)
+Tuition fees up to date,socioeconomic,binary,unclear,False,False,Recording time is not documented (temporal leakage risk)
+Gender,demographic,binary,enrollment,True,True,
+Scholarship holder,socioeconomic,binary,unclear,False,False,Recording time is not documented (temporal leakage risk)
+Age at enrollment,demographic,numerical,enrollment,True,True,
+International,demographic,binary,enrollment,True,True,
+Curricular units 1st sem (credited),academic,numerical,semester_1,False,True,
+Curricular units 1st sem (enrolled),academic,numerical,semester_1,False,True,
+Curricular units 1st sem (evaluations),academic,numerical,semester_1,False,True,
+Curricular units 1st sem (approved),academic,numerical,semester_1,False,True,
+Curricular units 1st sem (grade),academic,numerical,semester_1,False,True,
+Curricular units 1st sem (without evaluations),academic,numerical,semester_1,False,True,
+Curricular units 2nd sem (credited),academic,numerical,semester_2,False,False,Second-semester information is outside the study scope
+Curricular units 2nd sem (enrolled),academic,numerical,semester_2,False,False,Second-semester information is outside the study scope
+Curricular units 2nd sem (evaluations),academic,numerical,semester_2,False,False,Second-semester information is outside the study scope
+Curricular units 2nd sem (approved),academic,numerical,semester_2,False,False,Second-semester information is outside the study scope
+Curricular units 2nd sem (grade),academic,numerical,semester_2,False,False,Second-semester information is outside the study scope
+Curricular units 2nd sem (without evaluations),academic,numerical,semester_2,False,False,Second-semester information is outside the study scope
+Unemployment rate,macroeconomic,numerical,unclear,False,False,Recording time is not documented (temporal leakage risk)
+Inflation rate,macroeconomic,numerical,unclear,False,False,Recording time is not documented (temporal leakage risk)
+GDP,macroeconomic,numerical,unclear,False,False,Recording time is not documented (temporal leakage risk)
