@@ -1,0 +1,30 @@
+variable,group,n,dropouts,rate,ci_low,ci_high
+Gender,Female,2298,581,0.2528,0.2355,0.271
+Gender,Male,1241,556,0.448,0.4206,0.4758
+Attendance,Daytime,3157,971,0.3076,0.2917,0.3239
+Attendance,Evening,382,166,0.4346,0.3857,0.4847
+Displaced,Displaced,1942,534,0.275,0.2556,0.2953
+Displaced,Not displaced,1597,603,0.3776,0.3541,0.4016
+Age group,Age 19 or younger,1579,327,0.2071,0.1878,0.2278
+Age group,Age 20-24,1056,308,0.2917,0.265,0.3198
+Age group,Age 25-29,332,192,0.5783,0.5246,0.6302
+Age group,Age 30 or older,572,310,0.542,0.501,0.5824
+Semester 1,At least one approved unit,2957,677,0.2289,0.2142,0.2444
+Semester 1,No approved unit,582,460,0.7904,0.7555,0.8215
+Course,Advertising and Marketing,213,70,0.3286,0.2691,0.3943
+Course,Agronomy,171,67,0.3918,0.3218,0.4666
+Course,Animation and Multimedia Design,175,67,0.3829,0.3141,0.4567
+Course,Basic Education,158,72,0.4557,0.38,0.5335
+Course,Biofuel Production Technologies,10,7,0.7,0.3968,0.8922
+Course,Communication Design,174,39,0.2241,0.1685,0.2917
+Course,Equinculture,115,64,0.5565,0.4654,0.644
+Course,Informatics Engineering,133,68,0.5113,0.4272,0.5947
+Course,Journalism and Communication,267,82,0.3071,0.2548,0.3649
+Course,Management,302,109,0.3609,0.3088,0.4165
+Course,Management (evening),217,113,0.5207,0.4545,0.5863
+Course,Nursing,607,90,0.1483,0.1222,0.1788
+Course,Oral Hygiene,66,24,0.3636,0.2581,0.4842
+Course,Social Service,291,55,0.189,0.1482,0.2379
+Course,Social Service (evening),165,53,0.3212,0.2547,0.3958
+Course,Tourism,198,78,0.3939,0.3285,0.4634
+Course,Veterinary Nursing,277,79,0.2852,0.2352,0.341
