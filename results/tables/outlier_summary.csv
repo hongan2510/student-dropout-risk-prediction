@@ -1,0 +1,19 @@
+feature,min,median,max,n_flagged,percent
+Previous qualification (grade),95.0,133.1,190.0,179,4.05
+Admission grade,95.0,126.1,190.0,86,1.94
+Age at enrollment,17.0,20.0,70.0,441,9.97
+Curricular units 1st sem (credited),0.0,0.0,20.0,577,13.04
+Curricular units 1st sem (enrolled),0.0,6.0,26.0,424,9.58
+Curricular units 1st sem (evaluations),0.0,8.0,45.0,158,3.57
+Curricular units 1st sem (approved),0.0,5.0,26.0,180,4.07
+Curricular units 1st sem (grade),0.0,12.28571429,18.875,726,16.41
+Curricular units 1st sem (without evaluations),0.0,0.0,12.0,294,6.65
+Curricular units 2nd sem (credited),0.0,0.0,19.0,530,11.98
+Curricular units 2nd sem (enrolled),0.0,6.0,23.0,369,8.34
+Curricular units 2nd sem (evaluations),0.0,8.0,33.0,109,2.46
+Curricular units 2nd sem (approved),0.0,5.0,20.0,44,0.99
+Curricular units 2nd sem (grade),0.0,12.2,18.57142857,877,19.82
+Curricular units 2nd sem (without evaluations),0.0,0.0,12.0,282,6.37
+Unemployment rate,7.6,11.1,16.2,0,0.0
+Inflation rate,-0.8,1.4,3.7,0,0.0
+GDP,-4.06,0.32,3.51,0,0.0

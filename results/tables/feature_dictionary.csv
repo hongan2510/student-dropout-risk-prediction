@@ -1,0 +1,37 @@
+feature,group,type,timing,n_unique,min,max
+Marital Status,demographic,nominal,enrollment,6,1.0,6.0
+Application mode,admission,nominal,enrollment,18,1.0,57.0
+Application order,admission,ordinal,enrollment,8,0.0,9.0
+Course,admission,nominal,enrollment,17,33.0,9991.0
+Daytime/evening attendance,admission,binary,enrollment,2,0.0,1.0
+Previous qualification,admission,nominal,enrollment,17,1.0,43.0
+Previous qualification (grade),admission,numerical,enrollment,101,95.0,190.0
+Nacionality,demographic,nominal,enrollment,21,1.0,109.0
+Mother's qualification,socioeconomic,nominal,enrollment,29,1.0,44.0
+Father's qualification,socioeconomic,nominal,enrollment,34,1.0,44.0
+Mother's occupation,socioeconomic,nominal,enrollment,32,0.0,194.0
+Father's occupation,socioeconomic,nominal,enrollment,46,0.0,195.0
+Admission grade,admission,numerical,enrollment,620,95.0,190.0
+Displaced,demographic,binary,enrollment,2,0.0,1.0
+Educational special needs,socioeconomic,binary,enrollment,2,0.0,1.0
+Debtor,socioeconomic,binary,unclear,2,0.0,1.0
+Tuition fees up to date,socioeconomic,binary,unclear,2,0.0,1.0
+Gender,demographic,binary,enrollment,2,0.0,1.0
+Scholarship holder,socioeconomic,binary,unclear,2,0.0,1.0
+Age at enrollment,demographic,numerical,enrollment,46,17.0,70.0
+International,demographic,binary,enrollment,2,0.0,1.0
+Curricular units 1st sem (credited),academic,numerical,semester_1,21,0.0,20.0
+Curricular units 1st sem (enrolled),academic,numerical,semester_1,23,0.0,26.0
+Curricular units 1st sem (evaluations),academic,numerical,semester_1,35,0.0,45.0
+Curricular units 1st sem (approved),academic,numerical,semester_1,23,0.0,26.0
+Curricular units 1st sem (grade),academic,numerical,semester_1,797,0.0,18.875
+Curricular units 1st sem (without evaluations),academic,numerical,semester_1,11,0.0,12.0
+Curricular units 2nd sem (credited),academic,numerical,semester_2,19,0.0,19.0
+Curricular units 2nd sem (enrolled),academic,numerical,semester_2,22,0.0,23.0
+Curricular units 2nd sem (evaluations),academic,numerical,semester_2,30,0.0,33.0
+Curricular units 2nd sem (approved),academic,numerical,semester_2,20,0.0,20.0
+Curricular units 2nd sem (grade),academic,numerical,semester_2,782,0.0,18.57142857
+Curricular units 2nd sem (without evaluations),academic,numerical,semester_2,10,0.0,12.0
+Unemployment rate,macroeconomic,numerical,unclear,10,7.6,16.2
+Inflation rate,macroeconomic,numerical,unclear,9,-0.8,3.7
+GDP,macroeconomic,numerical,unclear,10,-4.06,3.51

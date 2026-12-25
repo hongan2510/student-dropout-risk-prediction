@@ -1,0 +1,14 @@
+check,count
+missing values,0
+duplicate rows (all columns),0
+duplicate rows (features only),0
+unexpected target labels,0
+binary values other than 0/1,0
+admission grades outside 0-200,0
+semester grades outside 0-20,0
+application order outside 0-9,0
+negative curricular units,0
+sem 1: approved > enrolled,0
+sem 1: zero enrolled units,180
+sem 1: grade equal to 0,718
+distinct macroeconomic combinations,10
